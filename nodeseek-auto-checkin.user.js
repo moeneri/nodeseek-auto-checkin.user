@@ -1,9 +1,13 @@
 // ==UserScript==
 // @name         NodeSeek 自动签到
 // @namespace    https://github.com/moeneri/nodeseek-auto-checkin.user
-// @version      1.0.3
+// @version      1.0.4
 // @description  NodeSeek 每日自动签到脚本
 // @author       moeneri
+// @homepageURL  https://github.com/moeneri/nodeseek-auto-checkin.user
+// @supportURL   https://github.com/moeneri/nodeseek-auto-checkin.user/issues
+// @updateURL    https://raw.githubusercontent.com/moeneri/nodeseek-auto-checkin.user/main/nodeseek-auto-checkin.user.js
+// @downloadURL  https://raw.githubusercontent.com/moeneri/nodeseek-auto-checkin.user/main/nodeseek-auto-checkin.user.js
 // @match        https://www.nodeseek.com/*
 // @icon         https://www.nodeseek.com/favicon.ico
 // @grant        GM_getValue
